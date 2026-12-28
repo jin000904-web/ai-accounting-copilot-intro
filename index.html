@@ -1,0 +1,343 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Finance AI Copilot</title>
+<meta name="description" content="회사 자료를 밖으로 보내지 않고 내 컴퓨터 안에서 답하는 회계·결산 AI입니다.">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/PretendardVariable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="site.css">
+<!-- 스크립트가 없거나 움직임을 줄였거나 이미 오프라인이면, 인터넷이 꺼진 마지막 장면을 그대로 보여 준다 -->
+<script>if (navigator.onLine && !matchMedia("(prefers-reduced-motion: reduce)").matches) document.documentElement.classList.add("online")</script>
+<script src="site.js" defer></script>
+<script src="play.js" defer></script>
+</head>
+<body>
+<header class="top">
+  <svg class="mark" viewBox="160 256 704 512" aria-hidden="true"><path d="M546 590 624 512 416 304 208 512 416 720 478 658"/><path class="link" d="M546 366 608 304 816 512 608 720 400 512 478 434"/></svg>
+  Finance AI Copilot
+</header>
+<main>
+  <section class="hero">
+    <h1 aria-label="인터넷을 꺼도 결산은 계속됩니다">
+      <span class="line">인터넷을
+        <button class="net" type="button" role="switch" aria-checked="false" aria-label="인터넷">
+          <span class="knob"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9.5a13 13 0 0 1 18 0M6.4 13a8 8 0 0 1 11.2 0M9.7 16.4a3.4 3.4 0 0 1 4.6 0"/><path class="cut" d="M4.5 3.5l15 17"/></svg></span>
+        </button>
+        꺼도</span>
+      <span class="line">결산은 계속됩니다</span>
+    </h1>
+    <div class="about">
+      <p class="what">회사 자료를 밖으로 보내지 않고, 내&nbsp;컴퓨터 안에서 답하는 회계·결산&nbsp;AI입니다.</p>
+      <p class="try" aria-live="polite">와이파이를 정말로 꺼 보세요. 이&nbsp;화면도 그대로 움직입니다.</p>
+    </div>
+    <!-- 가상 회사 자료를 넣고 찍은 실제 화면. 뒤의 그림일수록 답이 더 나와 있다 -->
+    <figure class="screen" role="img" aria-label="'시산표 차이가 왜 나?'라는 질문에, 대차가 맞지 않는 전표 5건과 그 합계가 시산표 차이 227,000원과 같다고 답한 프로그램 화면">
+      <picture><source media="(max-width: 760px)" srcset="images/ask-phone-0.webp" width="780" height="1120"><img src="images/ask-0.webp" width="2240" height="1480" alt=""></picture>
+      <picture><source media="(max-width: 760px)" srcset="images/ask-phone-1.webp" width="780" height="1120"><img src="images/ask-1.webp" width="2240" height="1480" alt=""></picture>
+      <picture><source media="(max-width: 760px)" srcset="images/ask-phone-2.webp" width="780" height="1120"><img src="images/ask-2.webp" width="2240" height="1480" alt=""></picture>
+      <picture><source media="(max-width: 760px)" srcset="images/ask-phone-2.webp" width="780" height="1120"><img src="images/ask-3.webp" width="2240" height="1480" alt=""></picture>
+    </figure>
+  </section>
+
+  <section class="talk">
+    <h2>세법이든 전표든 말로 물으면 됩니다</h2>
+    <div class="stage">
+      <div class="pin"><figure class="shot frames">
+        <picture><source media="(max-width: 760px)" srcset="images/talk-phone-1.webp" width="920" height="1120"><img src="images/talk-1.webp" width="1720" height="1440" loading="lazy" alt="인정이자를 익금에 넣고 지급이자는 손금불산입한다고 답하고 법인세법 제52조와 제28조를 보여 주는 화면"></picture>
+        <picture><source media="(max-width: 760px)" srcset="images/talk-phone-2.webp" width="920" height="1120"><img src="images/talk-2.webp" width="1720" height="1440" loading="lazy" alt="통합투자세액공제와는 하나만 골라야 하고 연구·인력개발비와 통합고용세액공제는 함께 받을 수 있다고 답하고 조세특례제한법 제127조 제4항을 보여 주는 화면"></picture>
+        <picture><source media="(max-width: 760px)" srcset="images/talk-phone-3.webp" width="920" height="1120"><img src="images/talk-3.webp" width="1720" height="1440" loading="lazy" alt="외국법인에 주는 사용료는 20%를 원천징수한다고 답하고 법인세법 제98조 제1항을 보여 주는 화면"></picture>
+        <picture><source media="(max-width: 760px)" srcset="images/talk-phone-4.webp" width="920" height="1120"><img src="images/talk-4.webp" width="1720" height="1440" loading="lazy" alt="판매후리스를 K-IFRS와 일반기업회계기준으로 나눠 답하고 근거 문단 번호를 보여 주는 화면"></picture>
+        <picture><source media="(max-width: 760px)" srcset="images/talk-phone-5.webp" width="920" height="1120"><img src="images/talk-5.webp" width="1720" height="1440" loading="lazy" alt="12월 말 통장 잔액이 장부보다 6,562,080원 많은 이유를 장부 잔액부터 통장 잔액까지 맞춰 보여 주는 화면"></picture>
+        <picture><source media="(max-width: 760px)" srcset="images/talk-phone-6.webp" width="920" height="1120"><img src="images/talk-6.webp" width="1720" height="1440" loading="lazy" alt="결산보고서를 워드 파일로 받는 단추와 주요 내용이 나온 화면"></picture>
+      </figure></div>
+      <ul>
+        <li><h3>대표이사 가지급금이 있으면 법인세가 어떻게 달라져?</h3><p>인정이자와 지급이자 손금불산입을 설명하고, 근거가 되는 법인세법과 시행령 조항 일곱 개를 붙입니다.</p></li>
+        <li><h3>중소기업특별세액감면과 다른 세액공제를 같이 받을 수 있어?</h3><p>함께 받을 수 있는 공제와 하나만 골라야 하는 공제를 나눠서 답합니다.</p></li>
+        <li><h3>외국 회사에 로열티(사용료)를 보낼 때 원천징수해야 해?</h3><p>세율과 납부 기한, 조세조약을 적용할 때 받아 둘 서류까지 답합니다.</p></li>
+        <li><h3>건물을 팔고 다시 빌려 쓰면 어떻게 처리해?</h3><p>K-&#8288;IFRS와 일반기업회계기준의 처리가 다르면 두 가지를 나란히 보여 줍니다.</p></li>
+        <li><h3>은행 대사 결과 알려줘</h3><p>통장과 장부의 차이를 은행계정조정표로 맞춰 보여 줍니다.</p></li>
+        <li><h3>결산보고서 만들어줘</h3><p>워드 초안을 바로 받습니다.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="versus">
+    <div>
+      <h2>같은 거래도 기준마다 답이&nbsp;다릅니다</h2>
+      <p>거래를 골라 보세요. 프로그램에 넣어 둔 세 가지 기준의 답을 줄여서 나란히 놓았습니다.</p>
+    </div>
+    <fieldset>
+      <legend>거래 고르기</legend>
+      <input type="radio" name="deal" id="deal-1" checked><label for="deal-1">퇴직급여충당부채</label>
+      <input type="radio" name="deal" id="deal-2"><label for="deal-2">재고자산 평가손실</label>
+      <input type="radio" name="deal" id="deal-3"><label for="deal-3">대손충당금</label>
+      <input type="radio" name="deal" id="deal-4"><label for="deal-4">자기주식 처분이익</label>
+      <input type="radio" name="deal" id="deal-5"><label for="deal-5">포인트 적립</label>
+      <input type="radio" name="deal" id="deal-6"><label for="deal-6">외화 환산손익</label>
+    </fieldset>
+    <div class="sides" aria-live="polite">
+      <article aria-label="퇴직급여충당부채">
+        <div><h3>K-&#8288;IFRS</h3><strong><span>현재가치로 할인</span></strong><p>확정급여제도에서 앞으로 줄 퇴직급여를 추정해 할인하고, 사외적립자산의 공정가치를 뺍니다.</p><p class="ref">제1019호 문단 57, 67</p></div>
+        <div><h3>일반기업회계기준</h3><strong><span>퇴직금 전액</span></strong><p>기말에 모든 직원이 한꺼번에 퇴직하면 지급할 퇴직금으로 적습니다.</p><p class="ref">제21장 문단 21.8</p></div>
+        <div><h3>세법</h3><strong><span>손금 한도 0%</span></strong><p>새로 쌓은 충당금은 사실상 손금이 되지 않습니다. 확정기여형 퇴직연금 부담금은 전액 손금입니다.</p><p class="ref">법인세법 시행령 제60조 제2항, 제44조의2 제3항</p></div>
+      </article>
+      <article aria-label="재고자산 평가손실">
+        <div><h3>K-&#8288;IFRS</h3><strong><span>그 기간의 비용</span></strong><p>순실현가능가치가 원가보다 낮으면 그 금액으로 줄이고, 줄인 금액을 비용으로 인식합니다.</p><p class="ref">제1002호 문단 9, 34</p></div>
+        <div><h3>일반기업회계기준</h3><strong><span>매출원가에 가산</span></strong><p>시가가 원가보다 낮으면 저가법으로 줄이고, 평가손실을 매출원가에 더합니다.</p><p class="ref">제7장 문단 7.16, 7.20</p></div>
+        <div><h3>세법</h3><strong><span>저가법일 때만 손금</span></strong><p>저가법으로 신고해야 인정됩니다. 원가법이면 파손이나 부패로 제값에 팔 수 없는 재고만 줄일 수 있습니다.</p><p class="ref">법인세법 시행령 제74조 제1항, 법인세법 제42조 제3항</p></div>
+      </article>
+      <article aria-label="대손충당금">
+        <div><h3>K-&#8288;IFRS</h3><strong><span>기대신용손실</span></strong><p>유의적인 금융요소가 없는 매출채권은 항상 전체기간 기대신용손실로 설정합니다.</p><p class="ref">제1109호 문단 5.5.15</p></div>
+        <div><h3>일반기업회계기준</h3><strong><span>대손추산액</span></strong><p>회수가 불확실한 채권을 합리적이고 객관적인 기준으로 계산한 금액으로 설정합니다.</p><p class="ref">제6장 문단 6.17의2</p></div>
+        <div><h3>세법</h3><strong><span>한도까지만 손금</span></strong><p>기말 채권 잔액의 1%와 대손실적률로 계산한 금액 중 큰 금액이 한도입니다.</p><p class="ref">법인세법 시행령 제61조 제2항</p></div>
+      </article>
+      <article aria-label="자기주식 처분이익">
+        <div><h3>K-&#8288;IFRS</h3><strong><span>자본에 직접 인식</span></strong><p>당기손익으로 인식하지 않고, 받은 대가를 자본에 바로 적습니다.</p><p class="ref">제1032호 문단 33</p></div>
+        <div><h3>일반기업회계기준</h3><strong><span>자본잉여금</span></strong><p>자기주식처분이익으로 적습니다. 남아 있던 처분손실이 있으면 먼저 상계합니다.</p><p class="ref">제15장 문단 15.9</p></div>
+        <div><h3>세법</h3><strong><span>익금불산입</span></strong><p>2027년 1월 1일부터 처분하는 자기주식의 이익에는 법인세를 매기지 않습니다.</p><p class="ref">법인세법 제17조 제1항, 부칙 제3조</p></div>
+      </article>
+      <article aria-label="포인트 적립">
+        <div><h3>K-&#8288;IFRS</h3><strong><span>수익 이연</span></strong><p>포인트가 고객에게 중요한 권리이면, 그만큼의 매출을 포인트를 쓰거나 만료될 때 인식합니다.</p><p class="ref">제1115호 문단 B40</p></div>
+        <div><h3>일반기업회계기준</h3><strong><span>충당부채</span></strong><p>앞으로 나갈 직접증분원가를 기준으로 충당부채를 적습니다.</p><p class="ref">제14장 문단 실14.13</p></div>
+        <div><h3>세법</h3><strong><span>부가세 없음</span></strong><p>우리가 적립해 준 포인트로 결제받은 금액은 공급가액에 넣지 않습니다.</p><p class="ref">부가가치세법 시행령 제61조 제2항</p></div>
+      </article>
+      <article aria-label="외화 환산손익">
+        <div><h3>K-&#8288;IFRS</h3><strong><span>당기손익</span></strong><p>외화예금과 외상값을 기말 환율로 바꾸고, 환율 차이를 당기손익으로 인식합니다.</p><p class="ref">제1021호 문단 23, 28</p></div>
+        <div><h3>일반기업회계기준</h3><strong><span>당기손익</span></strong><p>외화환산손익으로 적습니다. 외화로 된 매도가능채무증권의 환율 차이는 기타포괄손익입니다.</p><p class="ref">제23장 문단 23.9, 23.10</p></div>
+        <div><h3>세법</h3><strong><span>신고한 회사만 인정</span></strong><p>기말 환율로 평가하겠다고 신고하지 않았으면 기말 환산손익을 세무조정으로 없앱니다.</p><p class="ref">법인세법 시행령 제76조 제2항</p></div>
+      </article>
+    </div>
+  </section>
+
+  <section class="account">
+    <h2>숫자는 AI가 계산하지 않습니다</h2>
+    <!-- T계정: 왼쪽은 코드, 오른쪽은 AI 가 맡은 일 -->
+    <div class="ledger">
+      <div><h3>코드</h3><ul><li>보고서에서 금액을 찾습니다</li><li>합계와 비율을 계산합니다</li><li>정해 둔 질문의 답을 씁니다</li></ul></div>
+      <div><h3>AI</h3><ul><li>무엇을 묻는지 알아듣습니다</li><li>이어지는 질문에는 계산된 자료를 보고 답합니다</li><li>판단이 필요한 질문에 의견을 냅니다</li></ul></div>
+      <p>AI가 쓴 숫자가 자료와 다르면 그 문장은 버립니다.</p>
+    </div>
+  </section>
+
+  <section class="inside">
+    <h2>자료는 이&nbsp;안에서만 움직입니다</h2>
+    <div class="circuit">
+      <!-- 점이 질문에서 답까지 테두리를 따라 돈다. 인터넷 선은 이어지지 않는다 -->
+      <div class="loop">
+        <p>내 컴퓨터</p>
+        <ul><li><span>질문과 엑셀 자료</span></li><li><span>AI가 질문을 이해</span></li><li><span>코드가 찾고 계산</span></li><li><span>근거와 함께 답변</span></li></ul>
+        <i aria-hidden="true"></i>
+      </div>
+      <p class="out"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9.5a13 13 0 0 1 18 0M6.4 13a8 8 0 0 1 11.2 0M9.7 16.4a3.4 3.4 0 0 1 4.6 0"/><path class="cut" d="M4.5 3.5l15 17"/></svg>인터넷</p>
+    </div>
+    <ul class="three">
+      <li>AI 모델 6.6GB가 컴퓨터 안에 있습니다. 외부 AI 서비스를 쓰지 않습니다.</li>
+      <li>이 컴퓨터에서만 열립니다. 다른 컴퓨터와 다른 웹사이트의 요청은 막습니다.</li>
+      <li>대화 기록은 처음에 꺼져 있습니다. 끈 상태에서는 프로그램을 닫으면 자료도 사라집니다.</li>
+    </ul>
+  </section>
+
+  <section class="closing">
+    <figure class="shot"><picture><source media="(max-width: 760px)" srcset="images/closing-phone.webp" width="920" height="1320"><img src="images/closing.webp" width="2240" height="1480" loading="lazy" alt="2025년 12월 연 결산의 업무 29개 중 4개를 마친 결산관리 화면. 업무마다 담당자, 마감일, 확인할 지적 사항이 나온다"></picture></figure>
+    <div>
+      <h2>결산 업무와 마감일을 함께 챙깁니다</h2>
+      <p>표준 업무는 월&nbsp;결산 19개, 분기&nbsp;결산 25개, 연&nbsp;결산 29개입니다. 마감일은 주말과 공휴일을 뺀 영업일로 정합니다.</p>
+      <p>전표 검증 보고서를 넣으면 누락된 결산 분개와 미검토 지적이 업무 옆에 나옵니다.</p>
+    </div>
+    <figure class="days">
+      <figcaption>2025년 12월 연 결산 업무 29개를 마감일에 놓았습니다. 1월 7일 하루에 11개가 몰립니다. 날짜를 누르면 그날 마감할 업무가 나옵니다.</figcaption>
+      <div class="plot" role="group" aria-label="2026년 1월 마감일">
+        <div class="off"><span>1</span></div><button type="button" aria-pressed="false" aria-label="1월 2일 마감 1개" data-tasks="재고자산 실사"><em style="--i:0">1</em><b style="--i:0"></b><span>2</span></button><div class="off"><span>3</span></div><div class="off"><span>4</span></div><button type="button" aria-pressed="false" aria-label="1월 5일 마감 2개" data-tasks="매출 세금계산서 발행 및 매출 전표 마감|은행 계정 대사"><em style="--i:2">2</em><b style="--i:1"></b><b style="--i:2"></b><span>5</span></button><button type="button" aria-pressed="false" aria-label="1월 6일 마감 3개" data-tasks="매입 세금계산서 수취 및 매입 전표 마감|급여, 4대보험, 원천세 전표 확인|법인카드 및 경비 전표 마감"><em style="--i:5">3</em><b style="--i:3"></b><b style="--i:4"></b><b style="--i:5"></b><span>6</span></button><button type="button" aria-pressed="true" aria-label="1월 7일 마감 11개" data-tasks="가지급금과 가수금 정리|전표 오류 및 승인 누락 수정|매출채권 잔액 및 연령 확인|매입채무와 미지급금 잔액 확인|재고자산 수불 확인|고정자산관리대장 대사|감가상각비 계상|선급비용과 미지급비용 계상|이자수익과 이자비용 기간귀속 반영|부가가치세 예수금과 대급금 정리|외화 자산과 부채 환산" class=most><em style="--i:16">11</em><b style="--i:6"></b><b style="--i:7"></b><b style="--i:8"></b><b style="--i:9"></b><b style="--i:10"></b><b style="--i:11"></b><b style="--i:12"></b><b style="--i:13"></b><b style="--i:14"></b><b style="--i:15"></b><b style="--i:16"></b><span>7</span></button><button type="button" aria-pressed="false" aria-label="1월 8일 마감 6개" data-tasks="매출원가 대체|퇴직급여충당부채 설정|대손충당금 설정|재고자산평가손실 검토|차입금 유동성 대체|시산표 차대 및 이상 잔액 확인"><em style="--i:22">6</em><b style="--i:17"></b><b style="--i:18"></b><b style="--i:19"></b><b style="--i:20"></b><b style="--i:21"></b><b style="--i:22"></b><span>8</span></button><button type="button" aria-pressed="false" aria-label="1월 9일 마감 3개" data-tasks="법인세비용 계상|주요 계정 증감 분석|재무제표 작성"><em style="--i:25">3</em><b style="--i:23"></b><b style="--i:24"></b><b style="--i:25"></b><span>9</span></button><div class="off"><span>10</span></div><div class="off"><span>11</span></div><button type="button" aria-pressed="false" aria-label="1월 12일 마감 1개" data-tasks="결산보고서 작성 및 보고"><em style="--i:26">1</em><b style="--i:26"></b><span>12</span></button><div class="free"><span>13</span></div><div class="free"><span>14</span></div><button type="button" aria-pressed="false" aria-label="1월 15일 마감 1개" data-tasks="채권·채무 조회서 대사"><em style="--i:27">1</em><b style="--i:27"></b><span>15</span></button><div class="free"><span>16</span></div><div class="off"><span>17</span></div><div class="off"><span>18</span></div><button type="button" aria-pressed="false" aria-label="1월 19일 마감 1개" data-tasks="주석 작성"><em style="--i:28">1</em><b style="--i:28"></b><span>19</span></button>
+      </div>
+      <div class="tasks" aria-live="polite">
+        <h3>1월 7일 마감 11개</h3>
+        <ul><li>가지급금과 가수금 정리</li><li>전표 오류 및 승인 누락 수정</li><li>매출채권 잔액 및 연령 확인</li><li>매입채무와 미지급금 잔액 확인</li><li>재고자산 수불 확인</li><li>고정자산관리대장 대사</li><li>감가상각비 계상</li><li>선급비용과 미지급비용 계상</li><li>이자수익과 이자비용 기간귀속 반영</li><li>부가가치세 예수금과 대급금 정리</li><li>외화 자산과 부채 환산</li></ul>
+      </div>
+    </figure>
+  </section>
+
+  <section class="analysis">
+    <h2>재무제표만 넣어도 분석합니다</h2>
+    <p>유동비율, 부채비율 같은 재무비율 11개부터 손익분기점, 영업이익 증감 요인, 자금의 조달과 운용까지 계산합니다. 여러 해를 넣으면 추이 그래프가 생기고, 은행처럼 양식이 다른 재무제표도 읽습니다.</p>
+    <fieldset>
+      <legend>재무분석 화면 고르기</legend>
+      <input type="radio" name="view" id="view-1" checked><label for="view-1">요약</label>
+      <input type="radio" name="view" id="view-2"><label for="view-2">추이</label>
+      <input type="radio" name="view" id="view-3"><label for="view-3">손익분석</label>
+      <input type="radio" name="view" id="view-4"><label for="view-4">과목별</label>
+    </fieldset>
+    <figure class="shot frames">
+      <picture><source media="(max-width: 760px)" srcset="images/finance-phone-1.webp" width="920" height="1320"><img src="images/finance-1.webp" width="2880" height="1800" loading="lazy" alt="손익 구조와 재무상태 구성, 요약 손익계산서가 있는 재무분석 요약 화면"></picture>
+      <picture><source media="(max-width: 760px)" srcset="images/finance-phone-2.webp" width="920" height="1320"><img src="images/finance-2.webp" width="2880" height="1800" loading="lazy" alt="2020년부터 2025년까지의 매출액, 영업이익, 당기순이익, 자산·부채·자본 추이 그래프"></picture>
+      <picture><source media="(max-width: 760px)" srcset="images/finance-phone-3.webp" width="920" height="1320"><img src="images/finance-3.webp" width="2880" height="1800" loading="lazy" alt="손익분기점 매출액 18억 2,630만원과 안전한계율 33.9%, 계정별 변동비·고정비 구분, 매출 변동에 따른 영업이익 표가 있는 손익분석 화면"></picture>
+      <picture><source media="(max-width: 760px)" srcset="images/finance-phone-4.webp" width="920" height="1320"><img src="images/finance-4.webp" width="2880" height="1800" loading="lazy" alt="과목 목록에서 매출액을 골라 전기 비교와 계산 내역을 보는 화면"></picture>
+    </figure>
+  </section>
+
+  <section class="plan">
+    <h2>매출이 줄면 이익은 얼마나 남을까요?</h2>
+    <p>비용을 변동비와 고정비로 나눠 손익분기점을 계산합니다. 매출을 움직여 보세요.</p>
+    <div class="chart">
+      <div class="graph" aria-hidden="true">
+        <svg viewBox="0 0 100 100" preserveAspectRatio="none">
+          <defs><pattern id="hatch" width="1.1" height="100" patternUnits="userSpaceOnUse" patternTransform="skewX(-20)"><path d="M.3 0v100"/></pattern></defs>
+          <path class="loss"/><path class="gain"/><path class="cost"/><path class="sales"/><path class="now"/><path class="gap"/>
+        </svg>
+        <span class="name sales-name">매출액</span><span class="name cost-name">총비용</span>
+        <span class="even"><i></i><span>손익분기점<br><b></b></span></span>
+      </div>
+      <input type="range" min="-50" max="30" step="1" value="0" aria-label="매출 변동">
+      <p class="ends" aria-hidden="true"><span>-50%</span><span>변동 없음</span><span>+30%</span></p>
+    </div>
+    <div class="result">
+      <p><span class="change">매출이 그대로일 때</span> <span class="which">영업이익</span></p>
+      <output class="profit">3억 3,469만원</output>
+      <dl>
+        <div><dt>매출액</dt><dd class="v-sales">27억 6,155만원</dd></div>
+        <div><dt>총비용</dt><dd class="v-cost">24억 2,686만원</dd></div>
+        <div><dt>영업이익률</dt><dd class="v-rate">12.1%</dd></div>
+        <div><dt>안전한계율</dt><dd class="v-safe">33.9%</dd></div>
+      </dl>
+    </div>
+    <div class="mixed">
+      <h3>성격이 애매한 비용은 담당자가 정합니다</h3>
+      <div><p id="mix-1">수수료비용 <span>1억 795만원</span></p><fieldset aria-labelledby="mix-1"><input type="radio" name="mix-1" id="mix-1-f" value="0" checked><label for="mix-1-f">고정비</label><input type="radio" name="mix-1" id="mix-1-v" value="107953680"><label for="mix-1-v">변동비</label></fieldset></div>
+      <div><p id="mix-2">소모품비 <span>937만원</span></p><fieldset aria-labelledby="mix-2"><input type="radio" name="mix-2" id="mix-2-f" value="0" checked><label for="mix-2-f">고정비</label><input type="radio" name="mix-2" id="mix-2-v" value="9371286"><label for="mix-2-v">변동비</label></fieldset></div>
+      <div><p id="mix-3">차량유지비 <span>638만원</span></p><fieldset aria-labelledby="mix-3"><input type="radio" name="mix-3" id="mix-3-f" value="0" checked><label for="mix-3-f">고정비</label><input type="radio" name="mix-3" id="mix-3-v" value="6382942"><label for="mix-3-v">변동비</label></fieldset></div>
+    </div>
+  </section>
+
+  <section class="reports">
+    <h2>보고서는 워드&nbsp;파일로 받습니다</h2>
+    <p>결산보고서와 재무분석 보고서, 두 가지입니다. 해석 없이 표와 그래프로 채우고, 증감 사유는 담당자가 적을 칸으로 비워 둡니다.</p>
+    <div class="pages" role="region" aria-label="워드 보고서 네 쪽" tabindex="0">
+      <figure style="--i:0"><img src="images/report-1.webp" width="1190" height="1685" loading="lazy" alt="지적 사항, 시산표 차이, 은행 대사, 결산 점검 결과와 업무 진행률을 표로 정리한 쪽"><figcaption>결산보고서의 결산 현황</figcaption></figure>
+      <figure style="--i:1"><img src="images/report-2.webp" width="1190" height="1685" loading="lazy" alt="대차 불일치 전표 5건과 월별 은행 대사, 은행계정조정표가 있는 쪽"><figcaption>결산보고서의 은행 대사</figcaption></figure>
+      <figure style="--i:2"><img src="images/report-3.webp" width="1190" height="1685" loading="lazy" alt="매출액, 영업이익, 당기순이익과 주요 재무비율을 전기와 비교한 쪽"><figcaption>재무분석 보고서의 요약</figcaption></figure>
+      <figure style="--i:3"><img src="images/report-4.webp" width="1190" height="1685" loading="lazy" alt="2020년부터 2025년까지의 손익, 재무상태, 수익성 추이를 그래프와 표로 정리한 쪽"><figcaption>재무분석 보고서의 연도별 추이</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="basis">
+    <h2>회계기준 43개와 세법, 근거&nbsp;문단까지 보여&nbsp;줍니다</h2>
+    <figure class="shot"><picture><source media="(max-width: 760px)" srcset="images/tax-phone.webp" width="920" height="1320"><img src="images/tax.webp" width="1520" height="1280" loading="lazy" alt="세금계산서를 늦게 발급하면 가산세가 얼마인지 묻는 질문에 1%, 2%라고 답하고 부가가치세법 제60조 제2항을 함께 보여 주는 화면"></picture></figure>
+    <div>
+      <strong class="count" style="--from:0;--to:710" role="img" aria-label="710개"><span>개</span></strong>
+      <h3>질문마다 답을 미리 써 두었습니다</h3>
+      <p>기준서의 문단 4,630개를 읽어 들이고, 답 710개에 근거 문단과 조항 1,372개를 달았습니다. 같은 질문이라도 K-&#8288;IFRS와 일반기업회계기준의 답을 따로 썼고, 모두 2027년에 적용되는 기준입니다.</p>
+    </div>
+    <div class="index">
+      <div><h3>K-IFRS 22개</h3><ul><li><span>제1002호</span>재고자산</li><li><span>제1007호</span>현금흐름표</li><li><span>제1008호</span>재무제표의 작성기준</li><li><span>제1010호</span>보고기간후사건</li><li><span>제1012호</span>법인세</li><li><span>제1016호</span>유형자산</li><li><span>제1019호</span>종업원급여</li><li><span>제1020호</span>정부보조금의 회계처리와 정부지원의 공시</li><li><span>제1021호</span>환율변동효과</li><li><span>제1023호</span>차입원가</li><li><span>제1028호</span>관계기업과 공동기업에 대한 투자</li><li><span>제1032호</span>금융상품 표시</li><li><span>제1036호</span>자산손상</li><li><span>제1037호</span>충당부채, 우발부채, 우발자산</li><li><span>제1038호</span>무형자산</li><li><span>제1040호</span>투자부동산</li><li><span>제1103호</span>사업결합</li><li><span>제1109호</span>금융상품</li><li><span>제1110호</span>연결재무제표</li><li><span>제1115호</span>고객과의 계약에서 생기는 수익</li><li><span>제1116호</span>리스</li><li><span>제1118호</span>재무제표 표시와 공시</li></ul></div>
+      <div><h3>일반기업회계기준 21개 장</h3><ul><li><span>제2장</span>재무제표의 작성과 표시Ⅰ</li><li><span>제4장</span>연결재무제표</li><li><span>제5장</span>회계정책, 회계추정의 변경 및 오류</li><li><span>제6장</span>금융자산·금융부채</li><li><span>제7장</span>재고자산</li><li><span>제8장</span>지분법</li><li><span>제10장</span>유형자산</li><li><span>제11장</span>무형자산</li><li><span>제12장</span>사업결합</li><li><span>제13장</span>리스</li><li><span>제14장</span>충당부채, 우발부채 및 우발자산</li><li><span>제15장</span>자본</li><li><span>제16장</span>수익</li><li><span>제17장</span>정부보조금의 회계처리</li><li><span>제18장</span>차입원가자본화</li><li><span>제20장</span>자산손상</li><li><span>제21장</span>종업원급여</li><li><span>제22장</span>법인세회계</li><li><span>제23장</span>환율변동효과</li><li><span>제24장</span>보고기간후사건</li><li><span>제31장</span>중소기업 회계처리 특례</li></ul></div>
+      <div><h3>세법 14개</h3><ul><li>법인세법</li><li>법인세법 시행령</li><li>부가가치세법</li><li>부가가치세법 시행령</li><li>소득세법</li><li>소득세법 시행령</li><li>조세특례제한법</li><li>국세기본법</li><li>국세기본법 시행령</li><li>국세징수법</li><li>국세징수법 시행령</li><li>지방세법</li><li>지방세법 시행령</li><li>인지세법</li></ul></div>
+    </div>
+  </section>
+
+  <section class="quiz">
+    <div>
+      <h2>회계 질문 다섯 가지, 맞혀&nbsp;보세요</h2>
+      <p>고르면 프로그램이 하는 답과 근거 문단이 나옵니다.</p>
+      <p class="turn" aria-live="polite"></p>
+    </div>
+    <ol>
+      <li data-right="1">
+        <h3 tabindex="-1">안 쓰고 놀리는 기계도 감가상각할까요?</h3>
+        <p class="pick"><button class="pill" type="button" value="1">네</button><button class="pill" type="button" value="0">아니요</button></p>
+        <div class="why"><p class="verdict" aria-live="polite"></p><p>쓰지 않고 놀리는 기계도 감가상각을 계속해요. 매각예정으로 분류하면 중지해요.</p><p class="ref">K-IFRS 제1016호 문단 55</p></div>
+      </li>
+      <li data-right="0">
+        <h3 tabindex="-1">K-IFRS에서는 회사를 인수해서 생긴 영업권을 상각할까요?</h3>
+        <p class="pick"><button class="pill" type="button" value="1">네</button><button class="pill" type="button" value="0">아니요</button></p>
+        <div class="why"><p class="verdict" aria-live="polite"></p><p>상각하지 않고 손상차손만 빼요. 일반기업회계기준에서는 20년 이내의 내용연수 동안 정액법으로 상각해요.</p><p class="ref">K-IFRS 제1103호 문단 B63, 일반기업회계기준 제12장 문단 12.32</p></div>
+      </li>
+      <li data-right="0">
+        <h3 tabindex="-1">결산일이 지나서 결의한 배당금도 결산일 부채로 적을까요?</h3>
+        <p class="pick"><button class="pill" type="button" value="1">네</button><button class="pill" type="button" value="0">아니요</button></p>
+        <div class="why"><p class="verdict" aria-live="polite"></p><p>결산일에는 줄 의무가 없었으므로 부채로 적지 않아요. 배당 내용은 공시해요.</p><p class="ref">K-IFRS 제1010호 문단 12, 13</p></div>
+      </li>
+      <li data-right="1">
+        <h3 tabindex="-1">세금계산서 없이 법인카드로만 산 것도 부가세를 공제받을 수 있을까요?</h3>
+        <p class="pick"><button class="pill" type="button" value="1">네</button><button class="pill" type="button" value="0">아니요</button></p>
+        <div class="why"><p class="verdict" aria-live="polite"></p><p>부가세가 따로 적힌 신용카드 매출전표를 받고 수령명세서를 내고 전표를 보관하면 공제받을 수 있어요.</p><p class="ref">부가가치세법 제46조 제3항</p></div>
+      </li>
+      <li data-right="0">
+        <h3 tabindex="-1">공사가 멈춘 동안의 대출이자도 건물 원가에 넣을까요?</h3>
+        <p class="pick"><button class="pill" type="button" value="1">네</button><button class="pill" type="button" value="0">아니요</button></p>
+        <div class="why"><p class="verdict" aria-live="polite"></p><p>적극적인 개발활동을 멈춘 기간의 이자는 비용이에요. 과정상 꼭 필요한 일시적 지연이면 계속 원가에 넣어요.</p><p class="ref">K-IFRS 제1023호 문단 20, 21</p></div>
+      </li>
+    </ol>
+    <button class="pill" type="button" hidden>다음 문제</button>
+  </section>
+
+  <section class="fixes">
+    <h2>틀린 답은 이렇게 줄였습니다</h2>
+    <div>
+      <strong class="count" style="--from:84;--to:92" role="img" aria-label="92%"><span>%</span></strong>
+      <h3>앞 대화까지 보고 질문을 이해합니다</h3>
+      <p>정해 둔 말투로 찾던 방식을, AI가 대화의 흐름까지 읽는 방식으로 바꿨습니다. 질문 270개의 정답률이 84%에서 92%로 올랐습니다.</p>
+    </div>
+    <div>
+      <strong class="count" style="--from:4;--to:1" role="img" aria-label="1번"><span>번</span></strong>
+      <h3>두 번 골라 같을 때만 답합니다</h3>
+      <p>회계기준의 답은 제목만 보고 한 번, 내용까지 읽고 다시 한 번 고릅니다. 질문 167개에서 4번 나오던 틀린 답이 1번으로 줄었습니다.</p>
+    </div>
+    <div class="blank">
+      <h3>계산할 수 없으면 비워 두고 까닭을 적습니다</h3>
+      <blockquote>손익분기점 제외: 판매비와관리비의 세부 과목이 없어 변동비와 고정비를 나눌 수 없어요.</blockquote>
+    </div>
+  </section>
+
+  <section class="exam">
+    <h2>처음 보는 질문으로 시험했습니다</h2>
+    <div>
+      <p>답에 있어야 할 금액과 이름을 먼저 적어 둔 뒤 채점했습니다. 한 번 쓴 질문은 고치는 데 쓰고, 다음 시험에는 새 질문을 냅니다. 여러 말투, 보고서 질문, 지원하지 않는 요청은 90개를 모두 맞혔고, 이어지는 대화는 240개 중 185개를 맞혔습니다.</p>
+      <p>회계기준과 세법은 처음 보는 질문 60개로 따로 시험했습니다. 답이 있는 50개 중 37개는 맞는 답을 바로 보여 줬고, 10개는 비슷한 답으로 보여 준 후보 안에 맞는 답이 있었습니다. 2개는 틀린 답이었습니다. 답이 없는 10개는 모두 없다고 했습니다.</p>
+    </div>
+    <table>
+      <caption>고칠 때 보지 않은 질문의 정답률입니다. 이전 방식은 110개, 지금 방식은 330개로 시험했고 질문은 서로 다릅니다.</caption>
+      <thead><tr><th scope="col">질문</th><th scope="col">이전</th><td aria-hidden="true"></td><th scope="col">지금</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">이어지는 대화</th><td>43%</td><td aria-hidden="true"><i style="--from:43;--to:77"></i></td><td>77%</td></tr>
+        <tr><th scope="row">여러 말투</th><td>78%</td><td aria-hidden="true"><i style="--from:78;--to:100"></i></td><td>100%</td></tr>
+        <tr><th scope="row">보고서 질문</th><td>95%</td><td aria-hidden="true"><i style="--from:95;--to:100"></i></td><td>100%</td></tr>
+        <tr><th scope="row">지원하지 않는 요청</th><td>92%</td><td aria-hidden="true"><i style="--from:92;--to:100"></i></td><td>100%</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="limits">
+    <h2>아직 한계가 있습니다</h2>
+    <ul>
+      <li>앞의 말을 이어서 묻는 질문은 네 번에 한 번쯤 잘못 알아듣습니다.</li>
+      <li>실제 회사의 전표로는 시험하지 않았습니다.</li>
+      <li>회계기준과 세법 답은 전문가의 검토를 받지 않았습니다.</li>
+      <li>2027년에 세법 시행령이 바뀌면 그 내용은 새로 넣어야 합니다.</li>
+      <li>윈도우 업무용 PC에서는 속도를 재지 않았습니다.</li>
+    </ul>
+  </section>
+
+  <section class="end">
+    <h2 aria-label="이제 인터넷을 켜도 됩니다">
+      <span class="line">이제 인터넷을</span>
+      <span class="line"><button class="net" type="button" role="switch" aria-checked="false" aria-label="인터넷">
+          <span class="knob"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9.5a13 13 0 0 1 18 0M6.4 13a8 8 0 0 1 11.2 0M9.7 16.4a3.4 3.4 0 0 1 4.6 0"/><path class="cut" d="M4.5 3.5l15 17"/></svg></span>
+        </button>
+        켜도 됩니다</span>
+    </h2>
+    <p>켜도 회사 자료는 내 컴퓨터를 떠나지 않습니다.</p>
+    <nav class="dock" aria-label="더 보기">
+      <a href="https://github.com/jin000904-web/ai-accounting-copilot-intro" aria-label="GitHub 저장소"><svg viewBox="0 0 438.549 438.549" aria-hidden="true"><path fill="currentColor" d="M409.132 114.573c-19.608-33.596-46.205-60.194-79.798-79.8-33.598-19.607-70.277-29.408-110.063-29.408-39.781 0-76.472 9.804-110.063 29.408-33.596 19.605-60.192 46.204-79.8 79.8C9.803 148.168 0 184.854 0 224.63c0 47.78 13.94 90.745 41.827 128.906 27.884 38.164 63.906 64.572 108.063 79.227 5.14.954 8.945.283 11.419-1.996 2.475-2.282 3.711-5.14 3.711-8.562 0-.571-.049-5.708-.144-15.417a2549.81 2549.81 0 01-.144-25.406l-6.567 1.136c-4.187.767-9.469 1.092-15.846 1-6.374-.089-12.991-.757-19.842-1.999-6.854-1.231-13.229-4.086-19.13-8.559-5.898-4.473-10.085-10.328-12.56-17.556l-2.855-6.57c-1.903-4.374-4.899-9.233-8.992-14.559-4.093-5.331-8.232-8.945-12.419-10.848l-1.999-1.431c-1.332-.951-2.568-2.098-3.711-3.429-1.142-1.331-1.997-2.663-2.568-3.997-.572-1.335-.098-2.43 1.427-3.289 1.525-.859 4.281-1.276 8.28-1.276l5.708.853c3.807.763 8.516 3.042 14.133 6.851 5.614 3.806 10.229 8.754 13.846 14.842 4.38 7.806 9.657 13.754 15.846 17.847 6.184 4.093 12.419 6.136 18.699 6.136 6.28 0 11.704-.476 16.274-1.423 4.565-.952 8.848-2.383 12.847-4.285 1.713-12.758 6.377-22.559 13.988-29.41-10.848-1.14-20.601-2.857-29.264-5.14-8.658-2.286-17.605-5.996-26.835-11.14-9.235-5.137-16.896-11.516-22.985-19.126-6.09-7.614-11.088-17.61-14.987-29.979-3.901-12.374-5.852-26.648-5.852-42.826 0-23.035 7.52-42.637 22.557-58.817-7.044-17.318-6.379-36.732 1.997-58.24 5.52-1.715 13.706-.428 24.554 3.853 10.85 4.283 18.794 7.952 23.84 10.994 5.046 3.041 9.089 5.618 12.135 7.708 17.705-4.947 35.976-7.421 54.818-7.421s37.117 2.474 54.823 7.421l10.849-6.849c7.419-4.57 16.18-8.758 26.262-12.565 10.088-3.805 17.802-4.853 23.134-3.138 8.562 21.509 9.325 40.922 2.279 58.24 15.036 16.18 22.559 35.787 22.559 58.817 0 16.178-1.958 30.497-5.853 42.966-3.9 12.471-8.941 22.457-15.125 29.979-6.191 7.521-13.901 13.85-23.131 18.986-9.232 5.14-18.182 8.85-26.84 11.136-8.662 2.286-18.415 4.004-29.263 5.146 9.894 8.562 14.842 22.077 14.842 40.539v60.237c0 3.422 1.19 6.279 3.572 8.562 2.379 2.279 6.136 2.95 11.276 1.995 44.163-14.653 80.185-41.062 108.068-79.226 27.88-38.161 41.825-81.126 41.825-128.906-.01-39.771-9.818-76.454-29.414-110.049z"/></svg><span>GitHub 저장소</span></a>
+      <a href="https://www.notion.so/444d47a9f7248158b390eadacfe6b01e" aria-label="노션 페이지"><svg class="drawn" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="3"/><path d="M8.5 16.5v-9l7 9v-9"/></svg><span>노션 페이지</span></a>
+      <a href="Finance_AI_Copilot.pdf" aria-label="소개 PDF"><svg class="drawn" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2.5H6.5a2 2 0 0 0-2 2v15a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V8z"/><path d="M14 2.5V8h5.5M8.5 13h7M8.5 17h5"/></svg><span>소개 PDF</span></a>
+    </nav>
+  </section>
+</main>
+<footer>
+  <p>전표 오류는 <a href="https://jin000904-web.github.io/ai-accounting-audit-assistant-intro/">AI Accounting Audit Assistant</a>가 찾고, 그 보고서를 Finance AI Copilot이 읽고 답합니다.</p>
+  <p>맥과 윈도우에서 실행되고, 메모리 16GB 이상을 권합니다. 프로그램 코드와 설치 파일은 공개하지 않습니다.</p>
+  <p>화면 속 회사와 금액은 모두 가상 자료입니다.</p>
+</footer>
+</body>
+</html>
